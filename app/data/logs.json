@@ -1,0 +1,200 @@
+[
+  {
+    "timestamp": "2025-11-08T18:30:00.000000",
+    "mode": "upload",
+    "clip_path": "/static/clips/clip_example_upload.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-08T18:35:15.000000",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_example.mp4",
+    "alert_sent": false
+  },
+  {
+    "timestamp": "2025-11-11T06:45:49.424256",
+    "mode": "upload",
+    "clip_path": "/static/clips/clip_d74a469d-5532-472a-827e-62896d7e7c9a.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:05:15.134308",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_0c1b67b5-54cc-46a1-9d16-5e9ca164a4f0.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:05:31.931483",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_faa904ab-8d4f-4548-b7ed-7a2fa9f76b57.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:05:48.226388",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_bdce189c-0721-49e4-aba9-26bc062b0e57.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:06:08.610268",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_b5efedb1-6f3d-4c7c-8418-be07958167a6.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:06:23.011980",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_454b7c2d-3e1b-4164-85c8-073565bf8e87.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:06:42.951818",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_72a6ab68-1780-4ba8-b664-a0e8912852f6.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:07:06.217373",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_81ec2665-5c61-4f10-b377-6f8e66b48b61.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:07:26.028578",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_3304aeb5-e78f-4b82-9ebf-42f6379ecea8.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:07:42.229097",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_b652c641-e3d0-4030-b5b2-d95035d0a398.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:07:56.110742",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_48e97253-4513-4acb-ab90-e0088a7b49a1.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:12:00.069716",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_68294e59-4456-4134-918b-d71466e47474.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:12:17.342841",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_d6f05bb6-d5f2-4097-a860-14acd00f4d64.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:12:36.389479",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_32708ee9-cbf6-4fc0-8a11-322d3aa3a838.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:12:55.804529",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_c5a31bfa-5ad9-44ca-b0ed-63262b1b1051.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:13:10.676227",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_0f01f81f-9993-48a1-ad39-db65d88fec19.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:13:25.052751",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_4ef5b0fb-356f-43f3-847c-518a508d4518.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:13:46.527946",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_45e6e7ef-758d-4fbf-b172-aebff589fa93.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:14:08.407863",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_ed554d8c-675f-40af-82e1-035c37d69ca9.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:14:28.604715",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_9ac54928-af9d-49aa-8dea-6fcb040737d5.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:14:45.436032",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_368e7076-36c0-4b6f-bc7a-5341da5ab2b3.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:15:06.219086",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_c83a396b-2154-4c1c-8ca4-3909bb083f9c.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:15:23.404240",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_c541a956-9e4e-4d77-be66-62a4ddc80658.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:15:36.082000",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_219e8b02-aa9e-4d82-92c5-9ff232f7dd68.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:15:55.470922",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_aff687ba-02ff-48c2-a44e-3324b3d3bb5a.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:16:15.738858",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_33181933-fe36-4ad8-8312-0537b37202f6.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:16:29.652172",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_08b603f5-8333-433c-b806-9efdd9eabce0.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:16:50.645657",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_f41a0e15-1bcc-4030-8813-f2f1de9db430.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:17:11.659046",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_9471bd6d-5b6d-460b-b19f-bc2d52e5f0ff.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:17:26.579158",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_117a3f68-e25d-4396-b2ae-790c8e70de4d.mp4",
+    "alert_sent": true
+  },
+  {
+    "timestamp": "2025-11-11T07:17:48.741763",
+    "mode": "real-time",
+    "clip_path": "/static/clips/realtime_clip_e029f489-fcae-4c62-96b9-50ebf94c357b.mp4",
+    "alert_sent": true
+  }
+]

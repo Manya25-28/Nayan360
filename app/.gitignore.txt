@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.mp4
+*.avi
+*.mkv
+.DS_Store
+.env
+uploads/
+app/static/clips/
